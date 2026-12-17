@@ -1,12 +1,12 @@
 ---
-title: 27 Christmas Gifts for Men for Every Budget
+title: 27 Christmas Gifts for Men for Every Budget (2026)
 cover: /covers/christmas-gifts-for-men.webp
 pin: /pins/christmas-gifts-for-men.webp
-description: 27 Christmas gifts for men sorted by budget, from small basics under $25 to splurge-worthy picks over $100, so it's easy to find something that fits.
+description: 27 Christmas gifts for men for 2026, sorted by budget from under $25 to splurges over $100, plus last-minute ideas if Christmas is close.
 category: gift-guides
 topic: Gifts for Him
 date: 2026-07-27
-updated: July 27, 2026
+updated: December 17, 2026
 readTime: 19 min read
 answer: the best Christmas gifts for men fit the budget you're working with, not just his interests. This list is sorted by price, from small basics to splurge-worthy picks, so it's easy to find something in range.
 products: [
@@ -339,7 +339,18 @@ products: [
 
 Most Christmas gift guides for men sort picks by interest: tech guy, outdoor guy, foodie. That works fine for one name on the list, but it falls apart once there's a full list and a fixed budget to stretch across all of it.
 
-27 picks are sorted below by price instead, from under $25 up to splurge-worthy gifts over $100, so it's easy to grab something that fits whatever's left to spend on each name. For hobby-based picks year-round, the [47 Gifts for Him](/blog/gifts-for-him/) guide has more, and [Gifts for Men](/blog/gifts-for-men/) is sorted by who you're buying for, dad, brother, coworker, and more.
+The 27 picks below, refreshed for Christmas 2026, are sorted by price instead, from under $25 up to splurge-worthy gifts over $100, so it's easy to grab something that fits whatever's left to spend on each name. For hobby-based picks year-round, the [47 Gifts for Him](/blog/gifts-for-him/) guide has more, and [Gifts for Men](/blog/gifts-for-men/) is sorted by who you're buying for, dad, brother, coworker, and more.
+
+## Short on Time Before Christmas?
+
+Delivery windows shrink fast in the last weeks of December, and cutoffs differ by item, seller and shipping speed. Check the delivery estimate on each product page before you add it to your cart, rather than assuming it will arrive in time.
+
+If a pick won't make it, these still work on Christmas morning:
+
+- **E-gift cards:** Amazon and most big retailers send a gift card by email within minutes, and many let you schedule it to arrive on Christmas Day.
+- **Digital gifts:** A streaming sports pass, an audiobook subscription, or a class in something he's into all arrive by email, with nothing to ship.
+- **Same-day pickup:** many stores let you order online and collect the same day, which works well for books, grooming sets, warm basics and tools.
+- **A printed promise:** wrap a printout of the real gift with a short note that it's on the way. It still beats showing up empty-handed.
 
 <!-- products -->
 
@@ -363,6 +374,11 @@ Most Christmas gift guides for men sort picks by interest: tech guy, outdoor guy
 <details>
 <summary>Do the splurge picks work for anyone, or only tech-focused guys?</summary>
 <p>They cover more than tech. The splurge tier here includes a knife set and a fireplace heater alongside the espresso machine and robot vacuum, so it's not just gadgets for someone who's already tech-focused.</p>
+</details>
+
+<details>
+<summary>What's a good last-minute Christmas gift for a man?</summary>
+<p>An e-gift card for a store he already shops at, a digital gift tied to a hobby, such as a streaming sports pass or an audiobook subscription, or a warm basic like a beanie or scarf from a store with same-day pickup. If you want a pick from this list, check its delivery estimate first.</p>
 </details>
 
 ## Final Thoughts
