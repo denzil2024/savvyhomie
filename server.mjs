@@ -4,6 +4,7 @@ import path from 'node:path'
 
 const root = path.resolve('dist/client')
 const port = process.env.PORT || 3000
+const redirects = (JSON.parse(fs.readFileSync('vercel.json', 'utf8')).redirects || []).filter((r) => !r.has && !r.source.includes(':'))
 
 const mime = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css',
@@ -25,6 +26,14 @@ http.createServer((req, res) => {
   if (host.startsWith('www.') || wantsSlash) {
     const target = 'https://' + host.replace(/^www\./, '') + urlPath + (wantsSlash ? '/' : '') + reqUrl.search
     res.writeHead(301, { location: target, 'cache-control': 'public, max-age=86400' })
+    res.end()
+    return
+  }
+
+  // Same merged-post 301s Vercel serves from vercel.json, so they also work here.
+  const hit = redirects.find((r) => r.source.replace(/\/$/, '') + '/' === urlPath)
+  if (hit) {
+    res.writeHead(hit.statusCode || 301, { location: hit.destination, 'cache-control': 'public, max-age=86400' })
     res.end()
     return
   }

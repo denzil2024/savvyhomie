@@ -240,7 +240,7 @@ products: [
 
 Half of what's sold as "cottagecore" decor is brand new, distressed on a factory line to look inherited. That's backwards. A cottage bedroom is supposed to look like it came together over years, not out of one box.
 
-This is the version built entirely around that idea, materials with real age on them instead of a factory finish made to look that way. Not sure it's the right room? The pillar starts simpler, and [Cozy Master Bedroom Ideas](/blog/cozy-master-bedroom-ideas/), [Cozy Male Bedroom Decor](/blog/cozy-male-bedroom-decor/), and [Cozy Feminine Bedroom](/blog/cozy-feminine-bedroom/) each take the same idea somewhere else. This one is about a room that looks collected over years, not furnished in one weekend.
+This is the version built entirely around that idea, materials with real age on them instead of a factory finish made to look that way. Not sure it's the right room? The pillar starts simpler, and [Cozy Male Bedroom Decor](/blog/cozy-male-bedroom-decor/) and [Cozy Feminine Bedroom](/blog/cozy-feminine-bedroom/) each take the same idea somewhere else. This one is about a room that looks collected over years, not furnished in one weekend.
 
 <!-- products -->
 

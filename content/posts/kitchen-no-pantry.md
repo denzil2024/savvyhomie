@@ -6,7 +6,7 @@ description: No pantry doesn't mean no system. Here's how to organize a kitchen 
 category: home-questions
 topic: Home Questions
 date: 2026-11-22T10:00:00Z
-updated: November 22, 2026
+updated: December 17, 2026
 readTime: 20 min read
 answer: You can create an effective pantry system without a dedicated pantry by combining several small storage solutions. Start by assigning one or two kitchen cabinets to food storage. Add pull-out shelves or a lazy Susan to make items at the back easier to reach. If cabinet space is limited, use a rolling cart or freestanding cabinet for extra storage. || Make use of unused door and wall space for items that are easy to misplace. Store dry goods in clear, labeled containers so you can see what you have and avoid forgetting food at the back of a shelf. Keep only frequently used items on the countertop to prevent clutter. || Together, these solutions create an organized, accessible food storage system without requiring a built-in pantry.
 products: []
@@ -208,7 +208,15 @@ You also don't have to organize the entire kitchen in one day. Work through one 
 
 Sometimes every cabinet is already full before a single organizer gets added, and no amount of dividers or turntables changes that math. That means the kitchen has less usable space than the plan assumed, not that the system failed, and the fix has to look outside the kitchen's own four walls.
 
-A hallway closet, the gap under a staircase, or a shelf in a nearby closet can all do the job a pantry would have done, as long as it's close enough to the kitchen to reach without thinking twice. The [Kitchen Organization Ideas](/blog/kitchen-organization-ideas/) guide covers more ways to stretch a tight kitchen's existing cabinets before the search has to move past the kitchen itself.
+A hallway closet, the gap under a staircase, or a shelf in a nearby closet can all do the job a pantry would have done, as long as it's close enough to the kitchen to reach without thinking twice. A few spots plenty of homes already have take to food storage well:
+
+- **A coat closet's hanging rod** can hold cans and jars once a rod-mounted shelf kit goes on where the coats used to hang.
+- **A hallway linen closet** already has shelves at a comfortable height for overflow and backstock.
+- **A laundry room cabinet** suits the bulk buys that don't need to sit close to the stove.
+- **A mudroom cubby** with one bin per slot works as a grab-and-go snack shelf.
+- **An unused china cabinet** turns into a working pantry with a few organizers behind the glass.
+
+If that storage has to stay in view, a curtain across open shelving, a sliding barn door over a nook, or matching canisters in place of mixed packaging keep it looking planned, not like overflow. The [Kitchen Organization Ideas](/blog/kitchen-organization-ideas/) guide covers more ways to stretch a tight kitchen's existing cabinets before the search has to move past the kitchen itself.
 
 ## Keeping the System From Falling Apart in a Month
 

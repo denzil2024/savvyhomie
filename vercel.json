@@ -8,7 +8,16 @@
       "has": [{ "type": "host", "value": "www.savvyhomie.com" }],
       "destination": "https://savvyhomie.com/:path*",
       "permanent": true
-    }
+    },
+    { "source": "/blog/best-kitchen-gadgets", "destination": "/blog/kitchen-gadgets/", "statusCode": 301 },
+    { "source": "/blog/top-kitchen-gadgets", "destination": "/blog/kitchen-gadgets/", "statusCode": 301 },
+    { "source": "/blog/cool-kitchen-gadgets", "destination": "/blog/kitchen-gadgets/", "statusCode": 301 },
+    { "source": "/blog/small-pantry-organization-ideas", "destination": "/blog/small-pantry-ideas/", "statusCode": 301 },
+    { "source": "/blog/tiny-pantry-ideas", "destination": "/blog/small-pantry-ideas/", "statusCode": 301 },
+    { "source": "/blog/small-closet-hacks", "destination": "/blog/small-closet-organization-ideas/", "statusCode": 301 },
+    { "source": "/blog/cozy-bedroom-aesthetic", "destination": "/blog/cozy-bedroom-ideas/", "statusCode": 301 },
+    { "source": "/blog/cozy-master-bedroom-ideas", "destination": "/blog/cozy-bedroom-ideas/", "statusCode": 301 },
+    { "source": "/category/kitchen-finds/kitchen-gadgets-finds", "destination": "/category/kitchen-finds/", "statusCode": 301 }
   ],
   "headers": [
     {

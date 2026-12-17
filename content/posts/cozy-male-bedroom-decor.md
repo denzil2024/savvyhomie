@@ -240,7 +240,7 @@ products: [
 
 Walk into a bedroom decorated straight off a blog post and you can tell nobody asked who sleeps there. The advice reads the same every time, which is exactly why so little of it ever gets followed. Build a room around soft colors and delicate textures, and it'll sit there looking like it belongs to somebody else.
 
-That's the gap this list fills. Everything here leans on materials that hold up over years, wall art and leather and dark metal, paired with storage that solves a real morning. Want the basics first, or something built for a shared primary bedroom? [Cozy Bedroom Ideas](/blog/cozy-bedroom-ideas/) and [Cozy Master Bedroom Ideas](/blog/cozy-master-bedroom-ideas/) cover those.
+That's the gap this list fills. Everything here leans on materials that hold up over years, wall art and leather and dark metal, paired with storage that solves a real morning. Want the basics first, a seating corner, or a TV setup that doesn't run the room? [Cozy Bedroom Ideas](/blog/cozy-bedroom-ideas/) covers those.
 
 <!-- products -->
 

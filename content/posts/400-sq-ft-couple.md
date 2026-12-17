@@ -174,7 +174,7 @@ A stackable closet organiser can help you divide limited wardrobe space and keep
 - **Keep shared items separate:** Designate space for towels, bedding, cleaning supplies, and other household essentials instead of squeezing them into either person's section.
 - **Review the arrangement:** If one person needs more room for work clothes, equipment, or other belongings, discuss how to adjust the split.
 
-If one small closet has to work for two people, our [**small closet hacks**](/blog/small-closet-hacks/) guide has more ways to stretch it further.
+If one small closet has to work for two people, our [**small closet organization ideas**](/blog/small-closet-organization-ideas/) guide has more ways to stretch it further.
 
 <div class="product"><a href="https://link.amazon/B03ckfMQf" target="_blank" rel="nofollow sponsored noopener"><div class="product-photo-well"><img src="/products/400-sq-ft-couple-closet-organizer.webp" alt="Stackable closet organizer" class="product-photo" width="500" height="488" loading="lazy" decoding="async"></div></a><div class="txt" style="padding:16px 20px;"><a class="cta" href="https://link.amazon/B03ckfMQf" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon →</a></div></div>
 

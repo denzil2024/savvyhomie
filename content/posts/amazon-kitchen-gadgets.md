@@ -399,7 +399,7 @@ products: [
 
 A rotary cheese grater with tens of thousands of five-star reviews earned that rating one real kitchen at a time, not through a marketing budget. Amazon kitchen gadgets live or die by that same math, enough people bought it, used it, and left a review saying it holds up.
 
-32 picks are sorted below into four groups: chopping and slicing, electric appliances, the pantry and fridge, and stovetop and drinks, so you can jump straight to whichever part of the kitchen needs it most. For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 45 essentials, [23 Best Kitchen Gadgets](/blog/best-kitchen-gadgets/) covers the everyday keepers, [29 Top Kitchen Gadgets](/blog/top-kitchen-gadgets/) sorts picks by time of day, and [31 Cool Kitchen Gadgets](/blog/cool-kitchen-gadgets/) leans into the ones worth showing off.
+32 picks are sorted below into four groups: chopping and slicing, electric appliances, the pantry and fridge, and stovetop and drinks, so you can jump straight to whichever part of the kitchen needs help first. For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 70 essentials across nine categories, and [Amazon Kitchen Utensils](/blog/amazon-kitchen-utensils/) narrows in on hand tools.
 
 <!-- products -->
 
@@ -427,7 +427,7 @@ A rotary cheese grater with tens of thousands of five-star reviews earned that r
 
 <details>
 <summary>How is this list different from the other kitchen gadget guides on the site?</summary>
-<p>The <a href="/blog/kitchen-gadgets/">Kitchen Gadgets</a> pillar is the full 45-product roundup. <a href="/blog/best-kitchen-gadgets/">Best Kitchen Gadgets</a> covers 23 daily-use keepers. <a href="/blog/top-kitchen-gadgets/">Top Kitchen Gadgets</a> sorts 29 more by where they fit into a working day. <a href="/blog/cool-kitchen-gadgets/">Cool Kitchen Gadgets</a> leans into fun and novelty. This one sticks to picks with a genuine track record of five-star reviews on Amazon.</p>
+<p>The <a href="/blog/kitchen-gadgets/">Kitchen Gadgets</a> pillar is the full 70-product roundup across nine categories. This one sticks to picks with a genuine track record of five-star reviews on Amazon.</p>
 </details>
 
 <details>

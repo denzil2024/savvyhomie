@@ -258,7 +258,7 @@ products: [
 
 Feminine bedroom guides tend to circle the same four things: a soft palette, a chunky throw, some string lights, and a reminder to fluff the pillows. None of them get to what happens once a jewelry collection outgrows a small dish, or what goes on the wall once you're done with your third framed floral print.
 
-This list picks up right there. Real jewelry storage, brass and gold pieces with genuine weight, wall treatments that go past another print, and a bed dressed up beyond the comforter. Want the basics first, or something built for a different kind of room? [Cozy Bedroom Ideas](/blog/cozy-bedroom-ideas/), [Cozy Master Bedroom Ideas](/blog/cozy-master-bedroom-ideas/), and [Cozy Male Bedroom Decor](/blog/cozy-male-bedroom-decor/) cover those.
+This list picks up right there. Real jewelry storage, brass and gold pieces with genuine weight, wall treatments that go past another print, and a bed dressed up beyond the comforter. Want the basics first, or something built for a different kind of room? [Cozy Bedroom Ideas](/blog/cozy-bedroom-ideas/) and [Cozy Male Bedroom Decor](/blog/cozy-male-bedroom-decor/) cover those.
 
 <!-- products -->
 

@@ -234,7 +234,7 @@ A lot of pantry advice treats a deep shelf like one long surface, when it behave
 
 These 24 ways to organize a deep pantry shelf are sorted by exactly where each problem sits, not treated as one generic depth issue. Start with whichever part of your shelf is giving you the most trouble.
 
-The [Small Pantry Organization Ideas](/blog/small-pantry-organization-ideas/) guide covers the door and walls a tight pantry relies on, [Small Pantry Ideas](/blog/small-pantry-ideas/) sorts fixes by the room's actual shape, [Pantry Organization Tips](/blog/pantry-organization-tips/) walks through the process in order, [Tiny Pantry Ideas](/blog/tiny-pantry-ideas/) covers kitchens with no pantry at all, and the full [Kitchen Organization Ideas](/blog/kitchen-organization-ideas/) guide covers the rest of the kitchen.
+[Small Pantry Ideas](/blog/small-pantry-ideas/) sorts fixes by the room's actual shape, with shelf and container fixes for any layout, [Pantry Organization Tips](/blog/pantry-organization-tips/) walks through the process in order, and the full [Kitchen Organization Ideas](/blog/kitchen-organization-ideas/) guide covers the rest of the kitchen.
 
 <!-- products -->
 

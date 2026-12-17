@@ -474,8 +474,6 @@ Still catching a sour smell by the sink no matter how often it gets wiped down? 
 
 ## More Kitchen Organization Guides
 
-- [31 Small Pantry Organization Ideas for the Door, Walls, and Shelves](/blog/small-pantry-organization-ideas/), fixes that work no matter the pantry's layout, sorted by door and wall storage, shelf multipliers, bins and turntables, decanting containers, and labeling.
-- [29 Small Pantry Ideas Sorted by the Actual Shape of the Room](/blog/small-pantry-ideas/), sorted by pantry format instead of a single generic layout, corner, closet-style, apartment, small walk-in, and under the stairs.
+- [44 Small Pantry Ideas Sorted by Room Shape, Shelves, and Containers](/blog/small-pantry-ideas/), sorted by pantry format instead of a single generic layout, corner, closet-style, apartment, small walk-in, and under the stairs, plus shelf and container fixes for any of them.
 - [29 Pantry Organization Tips for a System That Holds Together](/blog/pantry-organization-tips/), a real six-step process instead of a random product list, from a clean slate through zones, containers, vertical room, labels, and the floor.
-- [29+ Tiny Pantry Ideas for Kitchens With No Pantry to Begin With](/blog/tiny-pantry-ideas/), repurposed cabinets and closets, dead space under the stairs, concealed storage, wall-only solutions, and vertical stacking for kitchens with no pantry room at all.
 - [24 Ways to Organize a Deep Pantry Shelf From the Back to the Front](/blog/organizing-deep-pantry-shelves/), sorted by exactly where the depth problem sits, the back you can't reach, the top shelf, eye level, the floor, and front-to-back layering.

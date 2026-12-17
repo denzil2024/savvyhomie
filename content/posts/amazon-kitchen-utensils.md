@@ -341,7 +341,7 @@ Search "kitchen utensils" on Amazon and the results split hard into two camps: a
 
 27 picks are sorted below into five groups so you can shop the way you're already shopping: silicone and stainless sets, wood and bamboo sets, cooking and serving tools, prep tools, and single-job specialty buys.
 
-For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 45 essentials, [23 Best Kitchen Gadgets](/blog/best-kitchen-gadgets/) covers the everyday keepers, [29 Top Kitchen Gadgets](/blog/top-kitchen-gadgets/) sorts picks by time of day, [31 Cool Kitchen Gadgets](/blog/cool-kitchen-gadgets/) leans into the ones worth showing off, and [32 Amazon Kitchen Gadgets](/blog/amazon-kitchen-gadgets/) rounds up the five-star reviewed favorites.
+For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 70 essentials across nine categories, and [32 Amazon Kitchen Gadgets](/blog/amazon-kitchen-gadgets/) rounds up the five-star reviewed favorites.
 
 <!-- products -->
 
@@ -369,7 +369,7 @@ For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guid
 
 <details>
 <summary>How is this list different from the other kitchen gadget guides on the site?</summary>
-<p>The <a href="/blog/kitchen-gadgets/">Kitchen Gadgets</a> pillar is the full 45-product roundup. <a href="/blog/best-kitchen-gadgets/">Best Kitchen Gadgets</a> covers 23 daily-use keepers. <a href="/blog/top-kitchen-gadgets/">Top Kitchen Gadgets</a> sorts 29 more by where they fit into a working day. <a href="/blog/cool-kitchen-gadgets/">Cool Kitchen Gadgets</a> leans into fun and novelty, and <a href="/blog/amazon-kitchen-gadgets/">Amazon Kitchen Gadgets</a> covers gadgets with a five-star track record. This one narrows in specifically on hand utensils, sorted by whether they come as a set or a single buy.</p>
+<p>The <a href="/blog/kitchen-gadgets/">Kitchen Gadgets</a> pillar is the full 70-product roundup across nine categories, and <a href="/blog/amazon-kitchen-gadgets/">Amazon Kitchen Gadgets</a> covers gadgets with a five-star track record. This one narrows in specifically on hand utensils, sorted by whether they come as a set or a single buy.</p>
 </details>
 
 <details>
