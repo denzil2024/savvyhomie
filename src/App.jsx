@@ -91,7 +91,7 @@ export default function App() {
             <div>
               <div className="ft-wordmark"><Logo /></div>
               <p className="ft-tag">{TAGLINE}</p>
-              <p className="ft-desc">Practical home &amp; kitchen tips, gift guides, and honest product picks, independently researched and reviewed. As an Amazon Associate, {SITE_NAME} earns from qualifying purchases.</p>
+              <p className="ft-desc">Practical home &amp; kitchen tips, gift guides, and honest product picks, researched from real owner reviews. As an Amazon Associate, {SITE_NAME} earns from qualifying purchases.</p>
             </div>
             <div>
               <p className="ft-col-t">Shop by Category</p>

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import EmailSignup from '../components/EmailSignup.jsx'
 
 const RULES = [
-  { t: 'Always Testing Something', d: "There's usually a new gadget on my counter or a room getting rearranged. If it doesn't earn a spot in my own home first, it doesn't make the site." },
+  { t: 'Always Digging Into Reviews', d: "Before anything makes the site, I read what owners say months after buying it, the one-star and three-star reviews included, and weigh it against what design school taught me about what holds up in a real home." },
   { t: 'Just Me, For Now', d: "SavvyHomie is a one-woman operation. Every post, every pick, and every reply in the inbox comes from me, not a team of writers." },
   { t: 'Updated, Not Abandoned', d: "Prices change and products get discontinued. When that happens here, the post gets fixed, not left to rot." },
 ]

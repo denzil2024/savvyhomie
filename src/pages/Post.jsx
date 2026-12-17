@@ -120,7 +120,7 @@ export default function Post() {
           <div className="byline-block">
             <span className="byline-avatar"><img src="/founder.webp" alt="Carol, author" width="720" height="1280" /></span>
             <p className="byline-author">By Carol</p>
-            <p className="byline-meta">Updated {post.updated}{post.readTime ? ` · ${post.readTime}` : ''} · Every pick independently reviewed</p>
+            <p className="byline-meta">Updated {post.updated}{post.readTime ? ` · ${post.readTime}` : ''} · Picks chosen from real owner reviews</p>
           </div>
         </header>
 
