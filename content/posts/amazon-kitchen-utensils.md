@@ -341,7 +341,7 @@ Search "kitchen utensils" on Amazon and the results split hard into two camps: a
 
 27 picks are sorted below into five groups so you can shop the way you're already shopping: silicone and stainless sets, wood and bamboo sets, cooking and serving tools, prep tools, and single-job specialty buys.
 
-For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 70 essentials across nine categories, and [32 Amazon Kitchen Gadgets](/blog/amazon-kitchen-gadgets/) rounds up the five-star reviewed favorites.
+For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 39 picks across nine categories, and [32 Amazon Kitchen Gadgets](/blog/amazon-kitchen-gadgets/) rounds up the five-star reviewed favorites.
 
 <!-- products -->
 

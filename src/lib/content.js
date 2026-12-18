@@ -103,6 +103,32 @@ export function getRelatedPosts(slug, category, limit = 3) {
   return pool.slice(0, limit)
 }
 
+// A post's sitemap lastmod: its Updated date when that's later than the
+// publish date, so a refreshed post tells crawlers it changed.
+function postLastmod(p) {
+  const updated = toISODate(p.updated)
+  if (updated && (!p.date || updated > String(p.date).slice(0, 10))) return updated
+  return p.date || undefined
+}
+
+// Newest lastmod among a list of posts.
+function newestLastmod(list) {
+  return list.map(postLastmod).filter(Boolean).reduce((max, d) => (!max || d.slice(0, 10) > max.slice(0, 10) ? d : max), undefined)
+}
+
+// Pages that aren't built from posts. Dates are when each page's text last
+// changed (git log of src/pages/*.jsx, matching the "Last updated" month the
+// legal pages show). Bump the date when you edit one of these pages.
+const STATIC_LASTMOD = {
+  '/about/': '2026-12-17',
+  '/contact/': '2026-07-22',
+  '/privacy-policy/': '2026-07-22',
+  '/cookie-policy/': '2026-07-27',
+  '/terms-of-service/': '2026-07-19',
+  '/affiliate-disclosure/': '2026-07-27',
+  '/how-we-pick-products/': '2026-07-27',
+}
+
 // Shared by getSitemapEntries() and getRoutes(): page 1 keeps the existing
 // bare URL (no redirect, no churn on already-indexed links), page 2+ gets its
 // own /page/n/ URL. lastmod only reflects the posts actually on that page,
@@ -112,7 +138,7 @@ function pagedEntries(basePath, list) {
   const entries = []
   for (let page = 1; page <= total; page++) {
     const pageList = paginate(list, page)
-    const lastmod = pageList.filter((p) => p.date).reduce((max, p) => (p.date > max ? p.date : max), pageList[0]?.date)
+    const lastmod = newestLastmod(pageList)
     entries.push({ loc: page === 1 ? basePath : `${basePath}page/${page}/`, lastmod })
   }
   return entries
@@ -138,14 +164,15 @@ export function getSitemapEntries() {
     .flatMap((c) => pagedEntries(`/category/${c.slug}/`, postsInCategory(c.slug)))
   const groupedCatEntries = categories
     .filter((c) => c.topics && c.topics.length > 1)
-    .map((c) => ({ loc: `/category/${c.slug}/` }))
+    .map((c) => ({ loc: `/category/${c.slug}/`, lastmod: newestLastmod(postsInCategory(c.slug)) }))
   return [
-    { loc: '/' }, { loc: '/about/' }, { loc: '/contact/' },
-    { loc: '/privacy-policy/' }, { loc: '/cookie-policy/' }, { loc: '/terms-of-service/' }, { loc: '/affiliate-disclosure/' }, { loc: '/how-we-pick-products/' },
+    // The homepage lists every post, so it changes whenever one does.
+    { loc: '/', lastmod: newestLastmod(posts) },
+    ...Object.entries(STATIC_LASTMOD).map(([loc, lastmod]) => ({ loc, lastmod })),
     ...catEntries,
     ...groupedCatEntries,
     ...topicEntries,
-    ...posts.map((p) => ({ loc: `/blog/${p.slug}/`, lastmod: p.date || undefined })),
+    ...posts.map((p) => ({ loc: `/blog/${p.slug}/`, lastmod: postLastmod(p) })),
   ]
 }
 

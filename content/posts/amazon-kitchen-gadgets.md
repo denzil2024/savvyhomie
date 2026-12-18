@@ -399,7 +399,7 @@ products: [
 
 A rotary cheese grater with tens of thousands of five-star reviews earned that rating one real kitchen at a time, not through a marketing budget. Amazon kitchen gadgets live or die by that same math, enough people bought it, used it, and left a review saying it holds up.
 
-32 picks are sorted below into four groups: chopping and slicing, electric appliances, the pantry and fridge, and stovetop and drinks, so you can jump straight to whichever part of the kitchen needs help first. For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 70 essentials across nine categories, and [Amazon Kitchen Utensils](/blog/amazon-kitchen-utensils/) narrows in on hand tools.
+32 picks are sorted below into four groups: chopping and slicing, electric appliances, the pantry and fridge, and stovetop and drinks, so you can jump straight to whichever part of the kitchen needs help first. For more of the same kitchen, the [Kitchen Gadgets](/blog/kitchen-gadgets/) guide covers 39 picks across nine categories, and [Amazon Kitchen Utensils](/blog/amazon-kitchen-utensils/) narrows in on hand tools.
 
 <!-- products -->
 
