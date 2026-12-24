@@ -103,6 +103,7 @@
 - **Angle:** Reassurance-first direct answer, studio-specific clutter causes.
 
 ### 15. "is it weird to not have a coffee table" / "is it weird to have no decorations on your walls"
+- **Published:** 2026-12-24 · /blog/no-coffee-table-bare-walls/
 - **SERP evidence:** Mixed, non-retailer SERPs; Apartment Therapy appears but doesn't lock the top 3.
 - **Why winnable:** Genuine normalcy/judgment-call questions with real variation in the existing coverage.
 - **Angle:** Short, confident "no, and here's when it actually works" answer post.
