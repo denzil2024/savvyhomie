@@ -743,6 +743,9 @@ footer.brand-ft {
 .brand-ft .ft-wordmark .logo-img { filter: invert(1); }
 .ft-tag { font-family: var(--serif); font-style: italic; font-size: var(--fs-lg); color: rgba(250,248,244,.9); margin: 0 0 10px; }
 .ft-desc { font-size: var(--fs-sm); color: rgba(250,248,244,.6); line-height: 1.9; max-width: 340px; margin: 0; }
+.ft-other { margin-top: 12px; }
+.ft-other a { color: rgba(250,248,244,.85); text-decoration: underline; text-decoration-color: var(--butter); text-underline-offset: 3px; transition: color .15s ease; }
+.ft-other a:hover { color: var(--butter); }
 .ft-inner { display: grid; grid-template-columns: 1.6fr 1.2fr 1fr 1fr; gap: 36px; margin-bottom: 44px; }
 .ft-col-t { font-family: var(--sans); font-size: var(--fs-label); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--butter); margin: 0 0 18px; }
 .ft-links { display: flex; flex-direction: column; gap: 11px; }

@@ -92,6 +92,7 @@ export default function App() {
               <div className="ft-wordmark"><Logo /></div>
               <p className="ft-tag">{TAGLINE}</p>
               <p className="ft-desc">Practical home &amp; kitchen tips, gift guides, and honest product picks, researched from real owner reviews. As an Amazon Associate, {SITE_NAME} earns from qualifying purchases.</p>
+              <p className="ft-desc ft-other">Our other project: <a href="https://vendli.shop/catalogue/c/home-living" target="_blank" rel="noopener">Vendli home &amp; living</a>, home finds from Kenyan suppliers, delivered in Kenya.</p>
             </div>
             <div>
               <p className="ft-col-t">Shop by Category</p>
