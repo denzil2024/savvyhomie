@@ -109,6 +109,7 @@
 - **Angle:** Short, confident "no, and here's when it actually works" answer post.
 
 ### 16. "is it normal to not unpack everything right away after moving"
+- **Published:** 2026-12-24 · /blog/not-unpacking-after-moving/
 - **SERP evidence:** Mover-company blogs (Atlas Van Lines, Public Storage) and a Fox News survey (average American takes 4.5 months to fully unpack) rather than forums, but zero retailer lock and real reassurance-shaped data.
 - **Why winnable:** Genuine reassurance-seeking question; distinct from CONTENT-PLAN.md's existing Moving/Packing spokes, which are planning-and-packing-tips content, not this post-move psychology angle.
 - **Angle:** "Yes, and Here's Why" reassurance plus a realistic room-by-room unpacking order.
