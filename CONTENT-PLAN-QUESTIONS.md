@@ -11,31 +11,37 @@
 ## Theme 1: Bathroom & Cleaning Judgment Calls
 
 ### 1. "is this mold or just dirt in my bathroom caulk"
+- **Published:** 2026-10-11 · /blog/bathroom-caulk-mold-or-dirt/
 - **SERP evidence:** A real r/Mold thread ("wife thinks this is mold") with genuine back-and-forth disagreement in the comments — one commenter says trapped moisture, another says bleach won't fix it if growth is underneath.
 - **Why winnable:** Exactly the judgment-call, can't-tell-from-a-photo question Reddit is good at. No retailer or big-media lock.
 - **Angle:** "Mold vs. Mildew vs. Just Dirt: How to Tell What's Actually Growing in Your Bathroom Caulk" — answer-first with a texture/smell/bleach-test decision tree. A mold-resistant caulk mention only at the end, as the fix.
 
 ### 2. "why does my bathroom smell musty even after cleaning"
+- **Published:** 2026-10-11 · /blog/bathroom-musty-smell-after-cleaning/
 - **SERP evidence:** Currently media and plumber-blog dominated (Hunker, Mr. Rooter), but zero retailer lock.
 - **Why winnable:** A strong direct-answer candidate (ventilation, hidden leaks, soft-item odor, toilet tank) even without a confirmed forum hit — the existing content is generic enough to out-depth.
 - **Angle:** Diagnostic flow covering ventilation, leaks, and overlooked odor sources.
 
 ### 3. "why does my shower curtain liner get slimy so fast"
+- **Published:** 2026-10-12 · /blog/shower-curtain-liner-slimy/
 - **SERP evidence:** No retailer lock; genuinely answerable with a biofilm/soap-residue explanation.
 - **Why winnable:** Specific, satisfying, currently under-explained territory.
 - **Angle:** Biofilm-and-residue explanation, antimicrobial liner mentioned only at the end.
 
 ### 4. "black stuff around the bathtub drain, is it mold"
+- **Published:** 2026-10-12 · /blog/bathtub-drain-black-mold/
 - **SERP evidence:** No retailer lock; a genuine diagnostic judgment call.
 - **Why winnable:** Texture-based decision tree (slimy/biofilm vs. gritty/mineral) matches the troubleshooting-not-shopping brief exactly.
 - **Angle:** Decision tree by texture, with the real fix for each case.
 
 ### 5. "why do my kitchen sponges smell so bad so fast"
+- **Published:** 2026-10-13 · /blog/kitchen-sponge-smell/
 - **SERP evidence:** No retailer lock; low difficulty.
 - **Why winnable:** A satisfying bacteria/biofilm explanation nobody's written with real specificity.
 - **Angle:** Direct-answer explainer, replacement cadence mentioned once as the practical fix.
 
 ### 6. "is it bad to keep cardboard boxes in the garage"
+- **Published:** 2026-10-15 · /blog/cardboard-boxes-garage-bad/
 - **SERP evidence:** One real forum counterpoint surfaced (decade-old boxes with no issues reported).
 - **Why winnable:** A genuine "it depends, here's how to tell" answer rather than a shopping guide.
 - **Angle:** Pest/moisture risk factors that actually matter, versus the ones that don't.
@@ -45,26 +51,31 @@
 ## Theme 2: Pantry & Kitchen Troubleshooting
 
 ### 7. "tiny bugs in pantry that are not weevils, what are they"
+- **Published:** 2026-11-18 · /blog/tiny-bugs-in-pantry-not-weevils/
 - **SERP evidence:** A real baking-forum thread (TheFreshLoaf) with genuine identification back-and-forth: flour mites vs. book lice vs. small beetles.
 - **Why winnable:** Classic "I have a photo, strangers identify it" forum territory, not owned by big pest-control or media sites (which only cover the commonly-named pests).
 - **Angle:** "Tiny Bugs in Your Pantry That Aren't Weevils: What They Actually Are and How to Get Rid of Them" — identification plus fix, airtight containers mentioned only as prevention.
 
 ### 8. "why does my pantry smell"
+- **Published:** 2026-11-19 · /blog/why-does-my-pantry-smell/
 - **SERP evidence:** Small-blog/media mixed (Chowhound, Homes & Gardens), genuinely answerable without a retailer owning it.
 - **Why winnable:** No clean single winner; a well-organized diagnostic flow beats the scattered existing coverage.
 - **Angle:** Spoiled food, pests, mold/humidity, leaks — as a diagnostic flow.
 
 ### 9. "why do my plastic containers always smell no matter how much I wash them"
+- **Published:** 2026-11-21 · /blog/why-do-plastic-containers-smell/
 - **SERP evidence:** Media-dominated but genuinely useful, science-forward answer available (oil molecules absorbing into plastic vs. glass).
 - **Why winnable:** Direct-answer AEO-style content underserved relative to the generic cleaning-tip coverage that currently ranks.
 - **Angle:** The absorption explanation, glass containers mentioned naturally as the actual fix.
 
 ### 10. "how do you organize a kitchen with no pantry"
+- **Published:** 2026-11-22 · /blog/kitchen-no-pantry/
 - **SERP evidence:** Apartment Therapy and Houzz visible, but no clean winner for the specific renter/no-pantry framing.
 - **Why winnable:** The "no pantry" angle skews renter/apartment — a sub-angle big sites under-serve relative to their generic "small kitchen" coverage.
 - **Angle:** Renter-specific no-pantry storage systems, distinct from the site's existing Small Kitchen cluster.
 
 ### 11. "is it normal for a kitchen to not have enough counter space in an older house"
+- **Published:** 2026-11-23 · /blog/old-house-kitchen-counter-space/
 - **SERP evidence:** Narrower variant of #10, worth testing separately — older-home layouts (galley kitchens, pre-dishwasher-era) are underserved.
 - **Why winnable:** Specific qualifier (older house) that generic counter-space content doesn't address.
 - **Angle:** Older-home-specific counter-space diagnosis and workarounds.
@@ -74,16 +85,19 @@
 ## Theme 3: Small-Space & Apartment Living
 
 ### 12. "is 400 square feet too small for a couple"
+- **Published:** 2026-11-23 · /blog/400-sq-ft-couple/
 - **SERP evidence:** Real forum threads (StreetEasy, Quarter to Three) with genuine lived-experience debate rather than expert consensus.
 - **Why winnable:** Exactly the "ask people who've actually done it" question communities like r/ApartmentLiving and r/Minimalism own in real life.
 - **Angle:** "Is 400 Square Feet Enough for Two People? What It Actually Takes" — honest answer (workable short-term, tight long-term), space-multiplying product mentions only where genuinely relevant.
 
 ### 13. "how do I know if I have too much stuff for my apartment"
+- **Published:** 2026-12-19 · /blog/too-much-stuff-for-apartment/
 - **SERP evidence:** No direct forum thread surfaced, but the self-diagnostic framing matches the recurring post format in r/declutter and r/minimalism almost exactly.
 - **Why winnable:** A diagnostic checklist answer beats the generic declutter listicles currently ranking.
 - **Angle:** Diagnostic checklist (piles with no home, buying storage to store storage), not a declutter listicle.
 
 ### 14. "is it normal for a studio apartment to feel cluttered no matter what"
+- **Published:** 2026-12-23 · /blog/studio-apartment-feels-cluttered/
 - **SERP evidence:** Design-blog dominated, no retailer lock.
 - **Why winnable:** A strong fit for the "is this normal" reassurance angle Reddit specializes in.
 - **Angle:** Reassurance-first direct answer, studio-specific clutter causes.
