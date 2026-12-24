@@ -699,6 +699,25 @@ article.post { max-width: 840px; margin: 0 auto; padding: 28px 0 64px; }
    visual mass that makes the default prose gap read cramped */
 .prose table + * { margin-top: 2.2em; }
 .table-scroll { overflow-x: auto; }
+/* phones: no sideways scrolling. Each row becomes a card in the product-card
+   style (hairline border, card surface, square corners) and each cell sits on
+   its own line under its column header, shown as the same butter-ink
+   small-caps label the desktop header uses. The first cell is the card's
+   title strip, styled like the desktop header row. Labels come from the
+   data-label posts-server.js adds to every body cell. */
+@media (max-width: 640px) {
+  .prose table, .prose tbody, .prose tr, .prose td { display: block; width: 100%; }
+  .prose table { border: 0; background: none; }
+  .prose thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+  .prose tbody tr { border: 1px solid var(--line); background: var(--card); }
+  .prose tbody tr + tr { margin-top: 14px; }
+  .prose tbody tr:nth-child(even) td { background: none; }
+  .prose td { border-top: 1px solid var(--line); padding: 11px 16px 12px; }
+  .prose td:first-child { border-top: 0; white-space: normal; background: var(--paper2) !important; border-bottom: 2px solid var(--butter-line); }
+  .prose td:first-child + td { border-top: 0; }
+  .prose td[data-label]::before { content: attr(data-label); display: block; margin-bottom: 3px; font-family: var(--sans); font-size: var(--fs-label); letter-spacing: .07em; text-transform: uppercase; font-weight: 600; color: var(--butter-ink); line-height: 1.4; }
+  .prose td[data-label=""]::before { content: none; }
+}
 .prose blockquote { border-left: 3px solid var(--butter); background: var(--paper2); padding: 16px 20px; margin: 1.5em 0 0; }
 .prose blockquote p { color: var(--ink); }
 

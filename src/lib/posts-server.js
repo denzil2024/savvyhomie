@@ -24,6 +24,25 @@ renderer.image = ({ href, title, text }) => {
 }
 marked.use({ renderer })
 
+// On phones, post tables stack each row as a card (see `.prose table` in
+// styles.css), which needs every body cell to carry its column header as a
+// data-label for the CSS to show above the value.
+const cellText = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+function labelTableCells(html) {
+  return html.replace(/<table>([\s\S]*?)<\/table>/g, (table, inner) => {
+    const head = inner.match(/<thead>([\s\S]*?)<\/thead>/)
+    if (!head) return table
+    const labels = [...head[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => cellText(m[1]).replace(/"/g, '&quot;'))
+    const body = inner.replace(/<tbody>([\s\S]*?)<\/tbody>/, (tb) =>
+      tb.replace(/<tr>([\s\S]*?)<\/tr>/g, (tr) => {
+        let i = 0
+        return tr.replace(/<td(\s[^>]*)?>/g, (td, attrs = '') => `<td${attrs} data-label="${labels[i++] || ''}">`)
+      }))
+    return `<table>${body}</table>`
+  })
+}
+marked.use({ hooks: { postprocess: labelTableCells } })
+
 const files = import.meta.glob('../../content/posts/*.md', { query: '?raw', import: 'default', eager: true })
 
 function parseFrontmatter(raw) {
